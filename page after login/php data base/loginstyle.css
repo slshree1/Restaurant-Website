@@ -1,0 +1,140 @@
+:root {
+    --orange: rgb(241, 159, 7);
+    --black: #1a1a1a;
+    --lightgray: rgb(248, 248, 248);
+    --red: rgb(233, 8, 8);
+    --pink: rgb(255, 13, 255);
+    --blue: rgb(16, 42, 99);
+    --yellow: rgb(216, 231, 12);
+    --navyblue: rgb(12, 165, 231);
+
+}
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body
+{
+    /* background-image:url('photo-1458253756247-1e4ed949191b.jpg'); */
+    background-size: 100% 740px;
+    background-color: black;
+    /* border: 200px solid yellow; */
+    
+}
+.contain
+{
+width: 300px;
+height: 450px;
+text-align: center;
+color: white;
+/* background-color: black; */
+margin-left: 36%;
+margin-top: 7%;
+border: 2px solid salmon;
+
+box-shadow:.1em .1em .1em var(--orange);
+filter: drop-shadow(.1em .1em .2em var(--pink));
+transition: transform .3s;
+animation: changeBG 10S linear infinite;
+}
+@keyframes  changeBG
+{
+    0%
+    {
+        background-color: rgb(15, 15, 16);
+    }
+    20%
+    {
+        background-color: rgb(11, 7, 7);
+    }
+    40%
+    {
+        background-color: rgb(38, 46, 15);
+    }
+    60%
+    {
+        background-color: rgb(83, 83, 83);
+    }
+    80%
+    {
+        background-color: rgb(12, 12, 12);
+    }
+    100%
+    {
+        background-color: rgb(3, 0, 0);
+    }
+}
+
+.contain .text{
+    position: relative;
+    top: 7%;}
+    .inp1{
+        border: none;
+        background-color: black;
+        border-bottom: 3px solid white;
+        font-size: 22px;
+        margin-top: 40px;
+        outline: none;
+        color: white;    
+    }
+    .inp2{
+        border: none;
+        background-color: black;
+        border-bottom: 3px solid white;
+        font-size: 22px;
+        margin-top: 40px;
+        outline: none;
+        color: white;    
+    }
+p
+{
+    margin-top: 30px;
+    font-size: 20px;
+
+}
+p span
+{
+    color: aquamarine;
+    cursor: pointer;
+
+}
+.text button
+{
+    width: 250px;
+    height: 44px;
+    background-color: rgb(118, 110, 125);
+    border: none;
+    font-size: 22px;border-radius: 30px;
+    margin-top:20px;
+    cursor: pointer;
+}
+button:hover
+{
+    border: 3px solid aqua;
+    color: white;
+    font-size: 20px;
+    background-color: rgb(57, 7, 40);
+}
+.contain h1{
+    font-size: 36px;
+    color: aqua;
+}
+.contain p
+{
+    color: gold;
+   
+}
+h6
+{
+    margin-top: 33px;
+    font-size: 18px;
+    color: burlywood;
+}
+span
+{
+    color: hotpink;
+}
+li
+{
+    text-align: center;
+}
